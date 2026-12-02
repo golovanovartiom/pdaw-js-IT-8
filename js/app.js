@@ -4,7 +4,7 @@ const MIN = 0;
 const MAX = 5;
 const PRICE = 60;
 
-const countEl = document.getElementById('count');
+const countEl = document.getElementById('count')
 const totalEl = document.getElementById('total');
 const minusBtn = document.getElementById('minus');
 const plusBtn = document.getElementById('plus');
