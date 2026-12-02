@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #2b2d42;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 340px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 22px;
+  text-align: left;
+}
+
+.subtitle {
+  margin: 0 0 20px;
+  font-size: 12px;
+  color: #777;
+  text-align: left;
+}
+
+.label {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.counter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+#count {
+  font-size: 36px;
+  font-weight: bold;
+  min-width: 40px;
+}
+
+.btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: #06d6a0;
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.btn.gray {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.price {
+  margin: 12px 0 4px;
+  font-size: 11px;
+  color: #888;
+}
+
+.total {
+  margin: 0 0 14px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.tag {
+  display: none;
+  margin-bottom: 8px;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 11px;
+}
+
+.tag-green {
+  background: #d8f5e8;
+  color: #0a8a5a;
+}
+
+.tag-orange {
+  background: #ffe9cc;
+  color: #c76a00;
+}
+
+.reset {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
+  background: #fff;
+  border: 2px solid #2b2d42;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+}
