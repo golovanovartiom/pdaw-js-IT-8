@@ -1,4 +1,4 @@
-let count = 0;
+let count = 0
 
 const MIN = 0;
 const MAX = 5;
